@@ -10,9 +10,7 @@
 **Authors:** Hajar Baider<sup>1</sup>, Imane Baider<sup>2</sup><br>
 <sup>1</sup> Computer Science and Smart Systems (C3S), Faculty of Sciences and Technologies of Tangier, Abdelmalek Essaadi University<br>
 <sup>2</sup> Intelligent Automation and BioMedGenomics, Faculty of Sciences and Technologies of Tangier, Abdelmalek Essaadi University<br>
-**Institution:** Faculté des Sciences et Techniques de Tanger, Université Abdelmalek Essaâdi<br>
-**Course:** FDO - M1 Agentic AI & Building AI Agents (Formation Doctorale Obligatoire)<br>
-**Course instructor:** Pr. Ikram Benabdelouahab<br>
+
 
 
 ## Table of Contents
